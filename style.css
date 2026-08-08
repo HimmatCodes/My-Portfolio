@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --card-bg: rgb(18, 11, 54);
+    --skill-bg: rgb(12, 45, 116);
+    --primary: aqua;
+}
+
+body {
+    background: linear-gradient(135deg, #000096, #0a0a63, #0a0a3a);
+    color: white;
+}
+
+header {
+    padding: 33px;
+    background: #0a0a3a;
+}
+
+h1 {
+    color: var(--primary);
+}
+
+span {
+    color: white;
+}
+
+nav {
+    position: sticky;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style-type: none;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+a {
+    color: white;
+    padding: 10px 14px;
+    text-decoration: none;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+a:hover {
+    background: rgba(0, 255, 255, 0.2);
+    color: var(--primary);
+}
+
+.pic {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+img {
+    height: 180px;
+    border-radius: 50%;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+img:hover {
+    box-shadow: 0 0 25px aqua;
+    transform: scale(1.9);
+}
+
+h3 {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 26px;
+}
+
+p {
+    text-align: center;
+    margin: 5px;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px 0 15px;
+    color: var(--primary);
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.fa-html5 {
+    color: orangered;
+}
+
+.fa-css3-alt {
+    color: blue;
+}
+
+.fa-js {
+    color: yellow;
+}
+
+.fa-react {
+    color: aqua;
+}
+
+.fa-php {
+    color: rgb(83, 43, 226);
+}
+
+.fa-python {
+    color: blueviolet;
+}
+
+.fa-java {
+    color: orange;
+}
+
+.fa-node {
+    color: green;
+}
+
+.fa-git-alt {
+    color: orange;
+}
+
+.fa-github {
+    color: white;
+}
+
+.skill-card {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px aqua;
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+}
+
+.h4 {
+    color: var(--primary);
+    font-size: 18px;
+}
+
+.sicn {
+    display: inline-block;
+    background: var(--skill-bg);
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin: 5px 3px;
+    font-size: 14px;
+}
+
+.follow {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.open a {
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.active {
+    background: aqua;
+    color: black !important;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.contact-box {
+    width: 100%;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    text-align: center;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: #0f172a;
+    color: white;
+    font-size: 14px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #aaa;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: cyan;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    transform: scale(1.05);
+    background: #00ffffcc;
+}
+
+@media (max-width: 500px) {
+    img {
+        height: 140px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+}
