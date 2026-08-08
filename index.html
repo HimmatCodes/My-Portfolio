@@ -12,7 +12,7 @@
 
 <body>
     <header>
-        <h1>My <span>Portfolio</span> </h1>
+        <h1>My <span class="heading">Portfolio</span> </h1>
         <nav>
             <ul>
                 <li><a href="#about">About</a></li>
@@ -31,7 +31,9 @@
         <p>Web Developer | Frontend Developer | Student</p>
     </div>
 
-    <h2>My <span>Skills</span></h2>
+    <div class="secskl">
+        <h2>My <span>Skills</span></h2>
+    </div>
 
     <div class="skills skls" id="skills">
 
@@ -92,29 +94,31 @@
 
     </div>
 
-    <h2>My <span>Projects</span></h2>
+    <div class="prj">
+        <h2>My <span>Projects</span></h2>
+    </div>
 
     <div class="projects" id="projects">
 
         <div class="card">
             <div class="desc">
                 <h4><span class="h4">R</span>ecipe Finder App</h4>
-                <p>A recipe finder app Built with React. Helps to search the delicious recipes.</p>
+                <p class="desc">A recipe finder app Built with React. Helps to search the delicious recipes.</p>
                 <span class="sicn"><i class="fab fa-react"></i> React</span>
                 <span class="sicn"><i class="fab fa-git-alt"></i> Git</span>
                 <span class="sicn"><i class="fab fa-github"></i> GitHub</span>
             </div>
             <div class="follow">
                 <span class="open"><a href="" title="Open Project"><i class="fa brand fa-link"></i></a></span>
-                <span class="open"><a href="https://github.com/HimmatCodes/recipe-finder-pro" title="View on GitHub"><i
-                            class="fab fa-github"></i></a></span>
+                <span class="open"><a href="https://github.com/HimmatCodes/recipe-finder-pro" title="View on GitHub">
+                        <i class="fab fa-github"></i></a></span>
             </div>
         </div>
 
         <div class="card">
             <div class="desc">
                 <h4><span class="h4">B</span>asic Calculator</h4>
-                <p>A basic working calculator made with HTML, CSS and JavaScript.</p>
+                <p class="desc">A basic working calculator made with HTML, CSS and JavaScript.</p>
                 <span class="sicn"><i class="fab fa-html5"></i> HTML</span>
                 <span class="sicn"><i class="fab fa-css3-alt"></i> CSS</span>
                 <span class="sicn"><i class="fab fa-js"></i> JavaScript</span>
@@ -123,14 +127,16 @@
             </div>
             <div class="follow">
                 <span class="open"><a href="" title="Open Project"><i class="fa solid fa-link"></i></a></span>
-                <span class="open"><a href="https://github.com/HimmatCodes/Basic-Calculator" title="View on GitHub"><i
-                            class="fab fa-github"></i></a></span>
+                <span class="open"><a href="https://github.com/HimmatCodes/Basic-Calculator" title="View on GitHub">
+                        <i class="fab fa-github"></i></a></span>
             </div>
 
         </div>
     </div>
 
-    <h2>About <span>Me</span></h2>
+    <div class="abt">
+        <h2>About <span>Me</span></h2>
+    </div>
     <div class="about" id="about">
         <p>
             I am a <span class="highlight">passionate Frontend Developer</span> and a dedicated student who enjoys
@@ -150,20 +156,22 @@
         </p>
 
         <ul class="about-points">
-            <li> Quick Learner |</li>
-            <li> Problem Solver |</li>
-            <li> Goal-Oriented |</li>
-            <li> Passionate Developer</li>
+            <li class="about-points"> Quick Learner |</li>
+            <li class="about-points"> Problem Solver |</li>
+            <li class="about-points"> Goal-Oriented |</li>
+            <li class="about-points"> Passionate Developer</li>
         </ul>
 
     </div>
 
-    <h2>Contact <span>Me</span></h2>
+    <div class="cnt">
+        <h2>Contact <span>Me</span></h2>
+    </div>
 
     <div class="contact" id="contact">
         <div class="contact-box">
 
-            <p>Send me a message </p>
+            <p class="msg">Send me a message </p>
 
             <form class="contact-form" id="contact-form">
 
@@ -182,7 +190,7 @@
     </div>
 
     <footer>
-        <p>© Portfolio Website | Made By Himmat Singh</p>
+        <p class="end">© Portfolio Website | Made By Himmat Singh</p>
     </footer>
 
     <script src="script.js"></script>

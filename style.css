@@ -12,13 +12,17 @@
 }
 
 body {
-    background: linear-gradient(135deg, #000096, #0a0a63, #0a0a3a);
+    background: white;
     color: white;
 }
 
 header {
     padding: 33px;
     background: #0a0a3a;
+}
+
+.heading {
+    color: white;
 }
 
 h1 {
@@ -73,6 +77,11 @@ img:hover {
     transform: scale(1.9);
 }
 
+.secskl {
+    background-color: #0a0a3a;
+    padding: 12px;
+}
+
 h3 {
     text-align: center;
     margin-top: 10px;
@@ -80,13 +89,17 @@ h3 {
 }
 
 p {
+    color: black;
     text-align: center;
     margin: 5px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
 }
 
 h2 {
     text-align: center;
-    margin: 30px 0 15px;
+    padding: 15px;
     color: var(--primary);
 }
 
@@ -137,6 +150,12 @@ h2 {
     color: white;
 }
 
+.skl-crd {
+    color: white;
+    font-size: 15px;
+    font-family: arial;
+}
+
 .skill-card {
     background: var(--card-bg);
     padding: 15px;
@@ -147,12 +166,17 @@ h2 {
 
 .skill-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 0 15px aqua;
+    box-shadow: 0 0 15px blue;
 }
 
 .icon {
     font-size: 35px;
     margin-bottom: 20px;
+}
+
+.prj {
+    background: #0a0a3a;
+    padding: 12px;
 }
 
 .projects {
@@ -171,7 +195,15 @@ h2 {
 
 .card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+    box-shadow: 0 0 20px blue;
+}
+
+.desc {
+    text-align: left;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    color: white;
+    font-size: 18px;
 }
 
 .h4 {
@@ -188,27 +220,47 @@ h2 {
     font-size: 14px;
 }
 
-.follow {
-    display: flex;
-    justify-content: flex-end;
-    margin-top: 10px;
+.abt {
+    background: #0a0a3a;
+    padding: 13px;
 }
 
-.open a {
-    margin-left: 10px;
-    font-size: 18px;
+.highlight {
+    color: black;
+    background-color: yellow;
+}
+
+.about-points {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.cnt {
+    background: #0a0a3a;
+    padding: 12px;
+    margin-top: 30px;
 }
 
 footer {
     text-align: center;
     padding: 30px;
     margin-top: 20px;
-    background: rgba(0, 0, 0, 0.3);
+    background: #0a0a3a;
 }
 
-.active {
-    background: aqua;
-    color: black !important;
+.end {
+    color: white;
+    font-family: arial;
+    font-size: 15px;
+}
+
+
+.msg {
+    color: white;
+    padding: 12px;
+    margin-bottom: 12px;
 }
 
 .contact {
@@ -222,8 +274,9 @@ footer {
     max-width: 600px;
     background: rgba(255, 255, 255, 0.05);
     padding: 30px;
+    background-color: #0a0a3a;
     border-radius: 15px;
-    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    box-shadow: 0 0 15px blue;
     text-align: center;
 }
 
@@ -239,15 +292,15 @@ footer {
     padding: 12px;
     border: none;
     outline: none;
+    background: gray;
     border-radius: 10px;
-    background: #0f172a;
     color: white;
     font-size: 14px;
 }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-    color: #aaa;
+    color: white;
 }
 
 .contact-form button {
